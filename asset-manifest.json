@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-state-and-props/static/css/main.fc4458c2.css",
+    "main.js": "/react-state-and-props/static/js/main.5689624b.js",
+    "index.html": "/react-state-and-props/index.html",
+    "main.fc4458c2.css.map": "/react-state-and-props/static/css/main.fc4458c2.css.map",
+    "main.5689624b.js.map": "/react-state-and-props/static/js/main.5689624b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fc4458c2.css",
+    "static/js/main.5689624b.js"
+  ]
+}
